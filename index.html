@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Saya</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merienda:wght@300..900&display=swap" rel="stylesheet">
+  <link rel="shortcut icon" href="image/html.png" type="image/x-icon">
+  <style>
+  .fu {font-family: "Merienda", cursive;}
+</style>
+</head>
+<body class="bg-[#edeae3] text-[#294888]">
+    <!-- Navbar -->
+  <nav class="bg-[#edeae3] shadow-md fixed w-full top-0 left-0 z-50">
+    <div class="max-w-7xl mx-auto flex justify-between items-center px-6 py-4">
+      
+      <!-- Logo -->
+      <a href="#home" class="text-2xl font-bold text-[#294888] fu">
+        MyPortfolio
+      </a>
+
+      <!-- Menu -->
+      <ul class="hidden md:flex space-x-8 font-semibold text-[#294888]">
+        <li><a href="#home" class="hover:text-[#f07a9a] transition">Home</a></li>
+        <li><a href="#services" class="hover:text-[#f07a9a] transition">What I Do</a></li>
+        <li><a href="#portfolio" class="hover:text-[#f07a9a] transition">Portfolio</a></li>
+        <li><a href="#skills" class="hover:text-[#f07a9a] transition">Skills</a></li>
+        <li><a href="#blog" class="hover:text-[#f07a9a] transition">Blog</a></li>
+        <li><a href="#contact" class="hover:text-[#f07a9a] transition">Contact</a></li>
+      </ul>
+
+      <!-- Tombol Mobile -->
+      <div class="md:hidden">
+        <button id="menu-btn" class="text-2xl text-[#294888]">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Dropdown Mobile -->
+    <div id="menu" class="hidden md:hidden bg-[#edeae3] px-6 pb-4">
+      <ul class="space-y-3 text-[#294888] font-semibold">
+        <li><a href="#home" class="block hover:text-[#f07a9a] transition">Home</a></li>
+        <li><a href="#services" class="block hover:text-[#f07a9a] transition">Services</a></li>
+        <li><a href="#portfolio" class="block hover:text-[#f07a9a] transition">Portfolio</a></li>
+        <li><a href="#skills" class="block hover:text-[#f07a9a] transition">Skills</a></li>
+        <li><a href="#blog" class="block hover:text-[#f07a9a] transition">Blog</a></li>
+        <li><a href="#contact" class="block hover:text-[#f07a9a] transition">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+
+  <!-- Hero Section -->
+  <section id="home" class="bg-gradient-to-r  min-h-screen flex items-center">
+  <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 items-center gap-10">
+    
+    <!-- Text -->
+    <div class="mb-20 md:mb-0">
+      <!-- Judul -->
+      <h1 class="text-5xl md:text-6xl font-extrabold text-[#294888] leading-snug mb-8 fu">
+        Welcome <span>to</span> <br> 
+        <span class="text-[#f07a9a] fu">My Portfolio</span>
+      </h1>
+
+      <!-- Paragraf -->
+      <p class="text-[#294888] tracking-[0.05em] leading-relaxed mb-10">Lorem ipsum dolor sit amet consectetur adipisicing elit. Maiores, eaque! Laborum aspernatur voluptas repellat temporibus! Inventore vel pariatur dolorem in beatae dolor numquam, et enim aliquam repellat nisi eligendi at.
+      </p>
+
+      <!-- Tombol -->
+      <a href="#contact"
+         class="bg-[#f07a9a] text-[#294888] font-bold px-8 py-4 rounded-lg shadow-lg hover:bg-[#ff8cab] transition inline-block">
+        contact
+      </a>
+    </div>
+
+    <!-- Image -->
+    <div class="flex justify-center md:justify-end">
+      <img src="image/image.png" alt="Hero Image" class="rounded-lg drop-shadow-2xl max-h-[450px]">
+    </div>
+  </div>
+</section>
+
+
+  <!-- What I Do -->
+<section id="services" class="py-20 px-6 max-w-6xl mx-auto">
+  <h2 class="text-3xl font-bold text-center mb-12 underline decoration-pink-600">
+  WHAT I DO
+</h2>
+
+
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+    <!-- Card 1 -->
+    <div class="bg-[#f07a9a] p-6 rounded-xl shadow-md">
+      <div class="flex items-center gap-3 mb-3">
+        <i class="fa-solid fa-desktop text-2xl text-[#294888]"></i>
+        <h3 class="text-xl font-semibold">Web Design</h3>
+      </div>
+      <p class="text-[#edeae3]">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+        Voluptas rerum delectus nobis magnam atque distinctio.
+      </p>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="bg-[#f07a9a] p-6 rounded-xl shadow-md">
+      <div class="flex items-center gap-3 mb-3">
+        <i class="fa-solid fa-mobile-screen text-2xl  text-[#294888]"></i>
+        <h3 class="text-xl font-semibold">App Design</h3>
+      </div>
+      <p class="text-[#edeae3]">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+        Tenetur, consequuntur!
+      </p>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="bg-[#f07a9a] p-6 rounded-xl shadow-md">
+      <div class="flex items-center gap-3 mb-3">
+        <i class="fa-solid fa-globe text-2xl text-[#294888]"></i>
+        <h3 class="text-xl font-semibold">Branding</h3>
+      </div>
+      <p class="text-[#edeae3]">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+        Aperiam incidunt fugit quam!
+      </p>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Portfolio -->
+  <section id="portfolio" class="py-20 px-6 max-w-6xl mx-auto">
+    <h2 class="text-3xl font-bold text-center mb-12 underline decoration-pink-600">PORTFOLIO</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-[#f07a9a] rounded-lg overflow-hidden shadow">
+  <img src="https://i.pinimg.com/1200x/18/14/e5/1814e5e05bf65129d12c65f47f380c65.jpg" alt="Project 1" class="w-full">
+  <div class="p-4">
+    <h3 class="font-semibold">Website with React JS</h3>
+    <p class="text-sm text-[#edeae3]">Membuat website menggunakan React JS</p>
+  </div>
+</div>
+
+<div class="bg-[#f07a9a] rounded-lg overflow-hidden shadow">
+  <img src="https://i.pinimg.com/1200x/8e/19/aa/8e19aac68113b581e883dde04be35b44.jpg" alt="Project 2" class="w-full">
+  <div class="p-4">
+    <h3 class="font-semibold">Website with React JS</h3>
+    <p class="text-sm text-[#edeae3]">Membuat website menggunakan React JS</p>
+  </div>
+</div>
+
+<div class="bg-[#f07a9a] rounded-lg overflow-hidden shadow">
+  <img src="https://i.pinimg.com/736x/70/fe/d0/70fed05b6548c60225107175c0273418.jpg" alt="Project 3" class="w-full">
+  <div class="p-4">
+    <h3 class="font-semibold ">Website with React JS</h3>
+    <p class="text-sm text-[#edeae3]">Membuat website menggunakan React JS</p>
+  </div>
+</div>
+
+    </div>
+  </section>
+
+  
+  <!-- My Skill -->
+<section id="skills" class="py-20 px-6 max-w-6xl mx-auto">
+  <!-- Judul besar -->
+  <h2 class="text-3xl font-bold text-center mb-4 underline decoration-pink-600">MY SKILL</h2>
+
+  <!-- Subjudul di kiri -->
+  <div class="mb-8">
+    <h3 class="text-xl font-semibold text-[#294888]">Web Developer</h3>
+    <p class="text-[#294888]">Saya memiliki skill seperti berikut</p>
+  </div>
+
+  <!-- Grid Skill -->
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+    <div class="bg-[#f489a6] p-6 rounded-xl flex items-center justify-center">
+      <img src="image/adobe.png" alt="Adobe Illustrator" class="h-12">
+    </div>
+    <div class="bg-[#f07a9a] p-6 rounded-xl flex items-center justify-center">
+      <img src="image/ps.png" alt="Adobe Photoshop" class="h-12">
+    </div>
+    <div class="bg-[#f07a9a] p-6 rounded-xl flex items-center justify-center">
+      <img src="image/html.png" alt="HTML5" class="h-12">
+    </div>
+    <div class="bg-[#f07a9a] p-6 rounded-xl flex items-center justify-center">
+      <img src="image/js.png" alt="JavaScript" class="h-12">
+    </div>
+    <div class="bg-[#f07a9a] p-6 rounded-xl flex items-center justify-center">
+      <img src="image/xd.png" alt="Adobe XD" class="h-12">
+    </div>
+    <div class="bg-[#f07a9a] p-6 rounded-xl flex items-center justify-center">
+      <img src="image/blender.png" alt="Blender" class="h-12">
+    </div>
+    <div class="bg-[#f07a9a] p-6 rounded-xl flex items-center justify-center">
+      <img src="image/sketch.png" alt="Sketch" class="h-12">
+    </div>
+    <div class="bg-[#f07a9a] p-6 rounded-xl flex items-center justify-center">
+      <img src="image/figma.png" alt="Figma" class="h-12">
+    </div>
+  </div>
+</section>
+
+
+
+<!-- My Blog -->
+<section id="blog" class="py-20 px-6 max-w-6xl mx-auto">
+  <h2 class="text-3xl font-bold text-center mb-12 underline decoration-pink-600">MY BLOG</h2>
+
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+    <!-- Card 1 -->
+<div class="bg-[#f07a9a] rounded-xl p-6 flex gap-4">
+  <!-- Date -->
+  <div class="bg-[#ff8cab] text-center px-3 py-2 rounded-lg">
+    <p class="text-sm text-[#294888]">Aug</p>
+    <p class="text-2xl font-bold text-[#edeae3]">24</p>
+  </div>
+  <!-- Content -->
+  <div>
+    <p class="text-sm font-semibold text-[#294888]">JANE DOE</p>
+    <h3 class="text-xl font-bold text-[#edeae3]">Review Jasa Website</h3>
+    <p class="text-[#edeae3]">Jasanya bagus, good job dan cepat</p>
+    <a href="#" class="text-[#294888] text-sm font-semibold mt-2 inline-block">Read More</a>
+  </div>
+</div>
+
+<!-- Card 2 -->
+<div class="bg-[#f07a9a] rounded-xl p-6 flex gap-4">
+  <div class="bg-[#ff8cab] text-center px-3 py-2 rounded-lg">
+    <p class="text-sm text-[#294888]">Sep</p>
+    <p class="text-2xl font-bold text-[#edeae3]">01</p>
+  </div>
+  <div>
+    <p class="text-sm font-semibold text-[#294888]">JOHN DOE</p>
+    <h3 class="text-xl font-bold text-[#edeae3]">Belajar HTML Dasar</h3>
+    <p class="text-[#edeae3]">Tutorial step by step untuk pemula</p>
+    <a href="#" class="text-[#294888] text-sm font-semibold mt-2 inline-block">Read More</a>
+  </div>
+</div>
+
+<!-- Card 3 -->
+<div class="bg-[#f07a9a] rounded-xl p-6 flex gap-4">
+  <div class="bg-[#ff8cab] text-center px-3 py-2 rounded-lg">
+    <p class="text-sm text-[#294888]">Sep</p>
+    <p class="text-2xl font-bold text-[#edeae3]">04</p>
+  </div>
+  <div>
+    <p class="text-sm font-semibold text-[#294888]">ADMIN</p>
+    <h3 class="text-xl font-bold text-[#edeae3]">Tips Belajar JavaScript</h3>
+    <p class="text-[#edeae3]">Cara cepat menguasai JS dengan latihan</p>
+    <a href="#" class="text-[#294888] text-sm font-semibold mt-2 inline-block">Read More</a>
+  </div>
+</div>
+
+  </div>
+</section>
+
+
+  <!-- Contact Me -->
+  <section id="contact" class="py-20 px-6 max-w-3xl mx-auto">
+  <h2 class="text-3xl font-bold text-center mb-4 underline decoration-[#f07a9a]">
+    CONTACT ME
+  </h2>
+  <p class="text-center text-gray-400 mb-8">Hubungi saya jika ingin bekerja sama</p>
+
+  <form class="bg-[#f07a9a] p-8 rounded-xl space-y-4 shadow-lg">
+    <div class="grid md:grid-cols-2 gap-4">
+      <input type="text" placeholder="Name" 
+             class="p-3 rounded bg-pink-100 text-[#294888] placeholder-[#294888] focus:outline-none focus:ring-2 focus:ring-[#294888]">
+      <input type="email" placeholder="Email" 
+             class="p-3 rounded bg-pink-100 text-[#294888] placeholder-[#294888] focus:outline-none focus:ring-2 focus:ring-[#294888]">
+    </div>
+    <textarea placeholder="Message" rows="5" 
+              class="w-full p-3 rounded bg-pink-100 text-[#294888] placeholder-[#294888] focus:outline-none focus:ring-2 focus:ring-[#294888]"></textarea>
+    
+    <button type="submit" 
+            class="w-full py-3 bg-[#294888] text-[#edeae3] rounded-lg font-semibold hover:bg-[#203864] transition">
+      Send Message
+    </button>
+  </form>
+</section>
+
+
+   <!-- Footer with Map -->
+<footer class="bg-[#edeae3] py-12 px-6 text-[#294888]">
+  <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-8 items-center">
+
+    <!-- Google Map -->
+    <div class="overflow-hidden rounded-lg shadow-md shadow-black">
+      <iframe
+        src="//www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d7927.963631548202!2d107.0407985!3d-6.523979499999999!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69bc6f106ae121%3A0xa63c302de778cf12!2sBagus%20Dayeuh!5e0!3m2!1sen!2sid!4v1756953919115!5m2!1sen!2sid"
+        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" 
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+
+    <!-- Address -->
+    <div>
+      <h3 class="text-2xl font-bold mb-3 underline decoration-[#f07a9a]">Alamat</h3>
+      <p class="mb-4">Jl. Raya Jonggol-Dayeuh, Sukanegara, Kec. Jonggol, Kabupaten Bogor, Jawa Barat 16830</p>
+
+      <!-- Social Icons -->
+      <div class="flex gap-4">
+        <a href="https://instagram.com/username" target="_blank" 
+           class="w-10 h-10 flex items-center justify-center rounded-full bg-[#294888] text-[#edeae3] hover:bg-[#f07a9a] transition">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="https://x.com/username" target="_blank" 
+           class="w-10 h-10 flex items-center justify-center rounded-full bg-[#294888] text-[#edeae3] hover:bg-[#f07a9a] transition">
+          <i class="fa-brands fa-x-twitter"></i>
+        </a>
+        <a href="https://linkedin.com/in/username" target="_blank" 
+           class="w-10 h-10 flex items-center justify-center rounded-full bg-[#294888] text-[#edeae3] hover:bg-[#f07a9a] transition">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+        <a href="https://wa.me/6281234567890" target="_blank" 
+           class="w-10 h-10 flex items-center justify-center rounded-full bg-[#294888] text-[#edeae3] hover:bg-[#f07a9a] transition">
+          <i class="fa-brands fa-whatsapp"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Copyright -->
+  <div class="text-center text-[#294888] mt-10 border-t border-[#f07a9a]/40 pt-6">
+    <p>
+      Copyright © 2025 — All Rights Reserved by 
+      <span class="text-[#f07a9a] font-semibold">Asadel</span>
+    </p>
+  </div>
+</footer>
+
+
+
+
+
+
+
+
+</body>
+</html>
